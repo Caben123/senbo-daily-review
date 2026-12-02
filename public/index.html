@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Senbo 每日复盘看板</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        <div>
+          <h1>Senbo 每日复盘看板</h1>
+          <p id="meta-updated" class="muted">正在加载最新复盘数据…</p>
+        </div>
+      </div>
+      <div class="controls">
+        <label class="select-wrap" aria-label="选择复盘日期">
+          <select id="date-select"></select>
+        </label>
+        <button id="theme-toggle" class="icon-btn" title="切换深浅色主题">◐</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- 1. A股核心指标 · 10日线状态矩阵（参考图核心视角） -->
+    <section class="section">
+      <div class="section-head">
+        <h2>A股核心指标 · 是否站在10日线上</h2>
+        <span class="section-sub">近 15 个交易日收盘价 vs MA10（悬停查看精确点位与偏离度）</span>
+      </div>
+      <div id="indices-grid" class="indices-grid"></div>
+      <div class="panel ma10-panel">
+        <div class="ma10-table-wrap">
+          <table class="ma10-table">
+            <thead id="ma10-head"></thead>
+            <tbody id="ma10-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Gemini AI 每日研报与图片复盘精华 -->
+    <section class="section">
+      <div class="section-head">
+        <h2>AI 研报与图片复盘精华</h2>
+        <span id="ai-meta" class="badge">Gemini</span>
+      </div>
+      <div id="ai-brief-box" class="brief-box"></div>
+      <div id="themes-grid" class="themes-grid"></div>
+      <div id="image-insights-wrap" class="sub-block" hidden>
+        <h3 class="sub-title">Telegram 复盘图片 AI 识图解读</h3>
+        <div id="image-insights-grid" class="insights-grid"></div>
+      </div>
+    </section>
+
+    <!-- 3. 同花顺热股 & 成交额前 20 -->
+    <section class="section dual-grid">
+      <div class="panel">
+        <div class="panel-head">
+          <h2>同花顺热股 TOP 20</h2>
+          <span class="muted">人气核心股与异动原因</span>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>股票</th>
+                <th class="num">涨跌幅</th>
+                <th class="num">热度(万)</th>
+              </tr>
+            </thead>
+            <tbody id="hot-stocks-body"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <h2>全市场成交额 TOP 20</h2>
+          <span id="turnover-summary" class="muted"></span>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>股票</th>
+                <th>行业</th>
+                <th class="num">涨跌幅</th>
+                <th class="num">成交额(亿)</th>
+              </tr>
+            </thead>
+            <tbody id="turnover-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Telegram 精选信息流（已去广） -->
+    <section class="section">
+      <div class="section-head">
+        <h2>Telegram 精选研报与快讯</h2>
+        <span id="tg-stats" class="muted"></span>
+      </div>
+      <div class="filter-bar">
+        <div id="channel-tabs" class="tabs"></div>
+        <label class="toggle-label">
+          <input type="checkbox" id="only-images-toggle" />
+          <span>仅看含图消息</span>
+        </label>
+      </div>
+      <div id="messages-list" class="messages-list"></div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p>数据来源：同花顺 · 东方财富 · Telegram 公开频道 | AI 分析：Gemini API | 托管于 AWS Amplify</p>
+  </footer>
+
+  <!-- 图片灯箱 -->
+  <div id="lightbox" class="lightbox" hidden>
+    <button id="lightbox-close" class="lightbox-close" aria-label="关闭">×</button>
+    <img id="lightbox-img" alt="原图预览" />
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
