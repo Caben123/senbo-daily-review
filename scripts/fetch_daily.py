@@ -136,17 +136,26 @@ def fetch_ths_indices() -> tuple[list[dict], dict]:
         parsed = []
         for row in rows[-(MA10_MATRIX_DAYS + 15) :]:
             parts = row.split(",")
-            if len(parts) < 7:
+            if len(parts) < 7 or not parts[4].strip():
+                continue
+            try:
+                close_v = float(parts[4])
+                open_v = float(parts[1]) if parts[1].strip() else close_v
+                high_v = float(parts[2]) if parts[2].strip() else close_v
+                low_v = float(parts[3]) if parts[3].strip() else close_v
+                vol_v = float(parts[5]) if parts[5].strip() else 0.0
+                amt_v = float(parts[6]) if parts[6].strip() else 0.0
+            except ValueError:
                 continue
             parsed.append(
                 {
                     "date": parts[0],
-                    "open": float(parts[1]),
-                    "high": float(parts[2]),
-                    "low": float(parts[3]),
-                    "close": float(parts[4]),
-                    "volume": float(parts[5]) if parts[5] else 0.0,
-                    "amount": float(parts[6]) if parts[6] else 0.0,
+                    "open": open_v,
+                    "high": high_v,
+                    "low": low_v,
+                    "close": close_v,
+                    "volume": vol_v,
+                    "amount": amt_v,
                 }
             )
 
