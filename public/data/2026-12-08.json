@@ -1,0 +1,1749 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08 19:02:19 CST",
+  "market": {
+    "ths_indices": [
+      {
+        "code": "883957",
+        "name": "同花顺全A指数",
+        "short": "同花顺全A指数",
+        "desc": "全市场A股综合表现",
+        "trade_date": "20261207",
+        "close": 1556.61,
+        "change_pct": -1.52,
+        "ma10": 1570.66,
+        "above_ma10": false,
+        "ma10_diff_pct": -0.89,
+        "amount_yi": 15851.2,
+        "sparkline": [
+          1727.81,
+          1747.54,
+          1721.33,
+          1685.47,
+          1645.56,
+          1620.77,
+          1603.18,
+          1562.36,
+          1488.05,
+          1530.52,
+          1528.66,
+          1473.54,
+          1465.67,
+          1572.96,
+          1631.96,
+          1614.34,
+          1635.38,
+          1646.87,
+          1580.62,
+          1556.61
+        ]
+      },
+      {
+        "code": "883902",
+        "name": "昨日成交前十",
+        "short": "昨日成交前十(883902)",
+        "desc": "同花顺官方昨日成交前十指数",
+        "trade_date": "20261207",
+        "close": 338.99,
+        "change_pct": -3.39,
+        "ma10": 349.68,
+        "above_ma10": false,
+        "ma10_diff_pct": -3.06,
+        "amount_yi": 1126.2,
+        "sparkline": [
+          368.3,
+          392.65,
+          387.16,
+          362.62,
+          327.63,
+          317.65,
+          323.91,
+          327.74,
+          316.85,
+          322.94,
+          329.31,
+          318.77,
+          321.36,
+          363.71,
+          377.55,
+          363.36,
+          370.06,
+          362.85,
+          350.88,
+          338.99
+        ]
+      },
+      {
+        "code": "883910",
+        "name": "同花顺热股",
+        "short": "同花顺热股",
+        "desc": "人气核心股指数",
+        "trade_date": "20261208",
+        "close": 18795.18,
+        "change_pct": -0.65,
+        "ma10": 19276.34,
+        "above_ma10": false,
+        "ma10_diff_pct": -2.5,
+        "amount_yi": 0.0,
+        "sparkline": [
+          20863.34,
+          20406.86,
+          19372.95,
+          18475.69,
+          17680.63,
+          17442.34,
+          17047.75,
+          16690.61,
+          17674.04,
+          18080.31,
+          17712.36,
+          18188.71,
+          19302.82,
+          20570.2,
+          19830.6,
+          20323.65,
+          19967.23,
+          19153.79,
+          18918.81,
+          18795.18
+        ]
+      },
+      {
+        "code": "883410",
+        "name": "最近多板",
+        "short": "最近多板",
+        "desc": "短线连板/多板情绪风向标",
+        "trade_date": "20261207",
+        "close": 5909.29,
+        "change_pct": -1.68,
+        "ma10": 5802.92,
+        "above_ma10": true,
+        "ma10_diff_pct": 1.83,
+        "amount_yi": 1200.8,
+        "sparkline": [
+          5846.73,
+          5943.48,
+          5895.38,
+          5697.63,
+          5605.66,
+          5309.28,
+          5112.24,
+          4949.13,
+          4743.69,
+          4982.94,
+          5192.27,
+          5252.28,
+          5368.95,
+          5657.48,
+          6061.03,
+          6055.12,
+          6287.09,
+          6235.4,
+          6010.27,
+          5909.29
+        ]
+      }
+    ],
+    "ma10_matrix": {
+      "columns": [
+        {
+          "code": "883957",
+          "name": "同花顺全A指数"
+        },
+        {
+          "code": "883902",
+          "name": "昨日成交前十(883902)"
+        },
+        {
+          "code": "883910",
+          "name": "同花顺热股"
+        },
+        {
+          "code": "883410",
+          "name": "最近多板"
+        }
+      ],
+      "rows": [
+        {
+          "date": "20261118",
+          "label": "2026-11-18 周三",
+          "cells": {
+            "883957": {
+              "close": 1603.18,
+              "ma10": 1687.54,
+              "above_ma10": false,
+              "diff_pct": -5.0
+            },
+            "883902": {
+              "close": 323.91,
+              "ma10": 358.77,
+              "above_ma10": false,
+              "diff_pct": -9.72
+            },
+            "883910": {
+              "close": 17442.34,
+              "ma10": 19318.01,
+              "above_ma10": false,
+              "diff_pct": -9.71
+            },
+            "883410": {
+              "close": 5112.24,
+              "ma10": 5600.41,
+              "above_ma10": false,
+              "diff_pct": -8.72
+            }
+          }
+        },
+        {
+          "date": "20261119",
+          "label": "2026-11-19 周四",
+          "cells": {
+            "883957": {
+              "close": 1562.36,
+              "ma10": 1670.87,
+              "above_ma10": false,
+              "diff_pct": -6.49
+            },
+            "883902": {
+              "close": 327.74,
+              "ma10": 353.23,
+              "above_ma10": false,
+              "diff_pct": -7.22
+            },
+            "883910": {
+              "close": 17047.75,
+              "ma10": 19031.69,
+              "above_ma10": false,
+              "diff_pct": -10.42
+            },
+            "883410": {
+              "close": 4949.13,
+              "ma10": 5543.84,
+              "above_ma10": false,
+              "diff_pct": -10.73
+            }
+          }
+        },
+        {
+          "date": "20261120",
+          "label": "2026-11-20 周五",
+          "cells": {
+            "883957": {
+              "close": 1488.05,
+              "ma10": 1650.03,
+              "above_ma10": false,
+              "diff_pct": -9.82
+            },
+            "883902": {
+              "close": 316.85,
+              "ma10": 348.63,
+              "above_ma10": false,
+              "diff_pct": -9.12
+            },
+            "883910": {
+              "close": 16690.61,
+              "ma10": 18780.42,
+              "above_ma10": false,
+              "diff_pct": -11.13
+            },
+            "883410": {
+              "close": 4743.69,
+              "ma10": 5471.48,
+              "above_ma10": false,
+              "diff_pct": -13.3
+            }
+          }
+        },
+        {
+          "date": "20261123",
+          "label": "2026-11-23 周一",
+          "cells": {
+            "883957": {
+              "close": 1530.52,
+              "ma10": 1633.26,
+              "above_ma10": false,
+              "diff_pct": -6.29
+            },
+            "883902": {
+              "close": 322.94,
+              "ma10": 344.74,
+              "above_ma10": false,
+              "diff_pct": -6.32
+            },
+            "883910": {
+              "close": 17674.04,
+              "ma10": 18598.67,
+              "above_ma10": false,
+              "diff_pct": -4.97
+            },
+            "883410": {
+              "close": 4982.94,
+              "ma10": 5408.62,
+              "above_ma10": false,
+              "diff_pct": -7.87
+            }
+          }
+        },
+        {
+          "date": "20261124",
+          "label": "2026-11-24 周二",
+          "cells": {
+            "883957": {
+              "close": 1528.66,
+              "ma10": 1613.34,
+              "above_ma10": false,
+              "diff_pct": -5.25
+            },
+            "883902": {
+              "close": 329.31,
+              "ma10": 340.85,
+              "above_ma10": false,
+              "diff_pct": -3.38
+            },
+            "883910": {
+              "close": 18080.31,
+              "ma10": 18373.45,
+              "above_ma10": false,
+              "diff_pct": -1.6
+            },
+            "883410": {
+              "close": 5192.27,
+              "ma10": 5343.17,
+              "above_ma10": false,
+              "diff_pct": -2.82
+            }
+          }
+        },
+        {
+          "date": "20261125",
+          "label": "2026-11-25 周三",
+          "cells": {
+            "883957": {
+              "close": 1473.54,
+              "ma10": 1585.95,
+              "above_ma10": false,
+              "diff_pct": -7.09
+            },
+            "883902": {
+              "close": 318.77,
+              "ma10": 333.46,
+              "above_ma10": false,
+              "diff_pct": -4.4
+            },
+            "883910": {
+              "close": 17712.36,
+              "ma10": 18058.35,
+              "above_ma10": false,
+              "diff_pct": -1.92
+            },
+            "883410": {
+              "close": 5252.28,
+              "ma10": 5274.05,
+              "above_ma10": false,
+              "diff_pct": -0.41
+            }
+          }
+        },
+        {
+          "date": "20261126",
+          "label": "2026-11-26 周四",
+          "cells": {
+            "883957": {
+              "close": 1465.67,
+              "ma10": 1560.38,
+              "above_ma10": false,
+              "diff_pct": -6.07
+            },
+            "883902": {
+              "close": 321.36,
+              "ma10": 326.88,
+              "above_ma10": false,
+              "diff_pct": -1.69
+            },
+            "883910": {
+              "close": 18188.71,
+              "ma10": 17836.54,
+              "above_ma10": true,
+              "diff_pct": 1.97
+            },
+            "883410": {
+              "close": 5368.95,
+              "ma10": 5221.41,
+              "above_ma10": true,
+              "diff_pct": 2.83
+            }
+          }
+        },
+        {
+          "date": "20261127",
+          "label": "2026-11-27 周五",
+          "cells": {
+            "883957": {
+              "close": 1572.96,
+              "ma10": 1549.13,
+              "above_ma10": true,
+              "diff_pct": 1.54
+            },
+            "883902": {
+              "close": 363.71,
+              "ma10": 326.99,
+              "above_ma10": true,
+              "diff_pct": 11.23
+            },
+            "883910": {
+              "close": 19302.82,
+              "ma10": 17829.53,
+              "above_ma10": true,
+              "diff_pct": 8.26
+            },
+            "883410": {
+              "close": 5657.48,
+              "ma10": 5217.39,
+              "above_ma10": true,
+              "diff_pct": 8.43
+            }
+          }
+        },
+        {
+          "date": "20261130",
+          "label": "2026-11-30 周一",
+          "cells": {
+            "883957": {
+              "close": 1631.96,
+              "ma10": 1547.77,
+              "above_ma10": true,
+              "diff_pct": 5.44
+            },
+            "883902": {
+              "close": 377.55,
+              "ma10": 331.98,
+              "above_ma10": true,
+              "diff_pct": 13.73
+            },
+            "883910": {
+              "close": 20570.2,
+              "ma10": 18038.98,
+              "above_ma10": true,
+              "diff_pct": 14.03
+            },
+            "883410": {
+              "close": 6061.03,
+              "ma10": 5262.93,
+              "above_ma10": true,
+              "diff_pct": 15.16
+            }
+          }
+        },
+        {
+          "date": "20261201",
+          "label": "2026-12-01 周二",
+          "cells": {
+            "883957": {
+              "close": 1614.34,
+              "ma10": 1547.12,
+              "above_ma10": true,
+              "diff_pct": 4.34
+            },
+            "883902": {
+              "close": 363.36,
+              "ma10": 336.55,
+              "above_ma10": true,
+              "diff_pct": 7.97
+            },
+            "883910": {
+              "close": 19830.6,
+              "ma10": 18253.97,
+              "above_ma10": true,
+              "diff_pct": 8.64
+            },
+            "883410": {
+              "close": 6055.12,
+              "ma10": 5337.51,
+              "above_ma10": true,
+              "diff_pct": 13.44
+            }
+          }
+        },
+        {
+          "date": "20261202",
+          "label": "2026-12-02 周三",
+          "cells": {
+            "883957": {
+              "close": 1635.38,
+              "ma10": 1550.34,
+              "above_ma10": true,
+              "diff_pct": 5.48
+            },
+            "883902": {
+              "close": 370.06,
+              "ma10": 341.17,
+              "above_ma10": true,
+              "diff_pct": 8.47
+            },
+            "883910": {
+              "close": 20323.65,
+              "ma10": 18542.11,
+              "above_ma10": true,
+              "diff_pct": 9.61
+            },
+            "883410": {
+              "close": 6287.09,
+              "ma10": 5455.0,
+              "above_ma10": true,
+              "diff_pct": 15.25
+            }
+          }
+        },
+        {
+          "date": "20261203",
+          "label": "2026-12-03 周四",
+          "cells": {
+            "883957": {
+              "close": 1646.87,
+              "ma10": 1558.79,
+              "above_ma10": true,
+              "diff_pct": 5.65
+            },
+            "883902": {
+              "close": 362.85,
+              "ma10": 344.68,
+              "above_ma10": true,
+              "diff_pct": 5.27
+            },
+            "883910": {
+              "close": 19967.23,
+              "ma10": 18834.05,
+              "above_ma10": true,
+              "diff_pct": 6.02
+            },
+            "883410": {
+              "close": 6235.4,
+              "ma10": 5583.62,
+              "above_ma10": true,
+              "diff_pct": 11.67
+            }
+          }
+        },
+        {
+          "date": "20261204",
+          "label": "2026-12-04 周五",
+          "cells": {
+            "883957": {
+              "close": 1580.62,
+              "ma10": 1568.05,
+              "above_ma10": true,
+              "diff_pct": 0.8
+            },
+            "883902": {
+              "close": 350.88,
+              "ma10": 348.08,
+              "above_ma10": true,
+              "diff_pct": 0.8
+            },
+            "883910": {
+              "close": 19153.79,
+              "ma10": 19080.37,
+              "above_ma10": true,
+              "diff_pct": 0.38
+            },
+            "883410": {
+              "close": 6010.27,
+              "ma10": 5710.28,
+              "above_ma10": true,
+              "diff_pct": 5.25
+            }
+          }
+        },
+        {
+          "date": "20261207",
+          "label": "2026-12-07 周一",
+          "cells": {
+            "883957": {
+              "close": 1556.61,
+              "ma10": 1570.66,
+              "above_ma10": false,
+              "diff_pct": -0.89
+            },
+            "883902": {
+              "close": 338.99,
+              "ma10": 349.68,
+              "above_ma10": false,
+              "diff_pct": -3.06
+            },
+            "883910": {
+              "close": 18918.81,
+              "ma10": 19204.85,
+              "above_ma10": false,
+              "diff_pct": -1.49
+            },
+            "883410": {
+              "close": 5909.29,
+              "ma10": 5802.92,
+              "above_ma10": true,
+              "diff_pct": 1.83
+            }
+          }
+        },
+        {
+          "date": "20261208",
+          "label": "2026-12-08 周二",
+          "cells": {
+            "883957": null,
+            "883902": null,
+            "883910": {
+              "close": 18795.18,
+              "ma10": 19276.34,
+              "above_ma10": false,
+              "diff_pct": -2.5
+            },
+            "883410": null
+          }
+        }
+      ]
+    },
+    "ths_hot_stocks": [
+      {
+        "rank": 1,
+        "code": "600410",
+        "name": "华胜天成",
+        "change_pct": 4.49,
+        "hot_score_wan": 107.7,
+        "tags": [
+          "华为鲲鹏",
+          "网络安全"
+        ],
+        "analyse": ""
+      },
+      {
+        "rank": 2,
+        "code": "002086",
+        "name": "东方海洋",
+        "change_pct": 9.98,
+        "hot_score_wan": 81.6,
+        "tags": [
+          "预制菜",
+          "幽门螺杆菌概念"
+        ],
+        "analyse": "行业原因：\n据新华社，中共中央政治局12月7日召开会议，分析研究2027年经济工作。针对明年的扩大内需工作，会议提到，要培育和激发内需潜力，推动消费扩容提质，促进投资止跌回稳。\n公司原因：\n1、据2026年12月5日公告，公司收到金通东洋私募基金及山高辰星提交的增加临时股东会临时提案的函，涉及修订《公司章程》及第九届董事会换届选举，董事会换届事项尚在推进中。\n2、据2026年11月17日互动易，公司主营业务分为海洋板块和大健康板块，海洋板块涵盖养殖、加工等业务，公司基本面未发生重大变化。\n3、据2026年8月26日半年报，公司大健康事业部在免疫技术平台、质谱技术平台、分子技术平台及第三方医学检验实验室等四大平台持续发展。\n4、据中证报10月27日报道，近几年，每到四季度，市场经常掀起一波生肖行情。2027年为羊年，最近部分A股名称中带有“羊、洋、阳”的个股频频异动。 \n\n（免责声明：本内容由AI技术搜集公开信息总结生成，仅供参考，不构成投资建议，以上市公司公告为准）"
+      },
+      {
+        "rank": 3,
+        "code": "000158",
+        "name": "常山北明",
+        "change_pct": 5.4,
+        "hot_score_wan": 76.0,
+        "tags": [
+          "华为昇腾",
+          "华为盘古"
+        ],
+        "analyse": ""
+      },
+      {
+        "rank": 4,
+        "code": "002242",
+        "name": "九阳股份",
+        "change_pct": 2.75,
+        "hot_score_wan": 72.6,
+        "tags": [
+          "净水概念",
+          "家用电器"
+        ],
+        "analyse": ""
+      },
+      {
+        "rank": 5,
+        "code": "600839",
+        "name": "四川长虹",
+        "change_pct": 1.3,
+        "hot_score_wan": 68.5,
+        "tags": [
+          "华为欧拉",
+          "财税数字化"
+        ],
+        "analyse": ""
+      },
+      {
+        "rank": 6,
+        "code": "002261",
+        "name": "拓维信息",
+        "change_pct": 7.76,
+        "hot_score_wan": 44.1,
+        "tags": [
+          "华为昇腾",
+          "华为欧拉"
+        ],
+        "analyse": ""
+      },
+      {
+        "rank": 7,
+        "code": "002131",
+        "name": "利欧股份",
+        "change_pct": 9.95,
+        "hot_score_wan": 42.1,
+        "tags": [
+          "小红书概念",
+          "快手概念"
+        ],
+        "analyse": "1、据2026年12月7日公告，公司2026年第二次临时股东会审议通过回购公司股份方案，拟以5000万元至1亿元回购股份用于注销并减少注册资本。\n2、据2026年11月4日互动易，公司液冷相关产品正持续推进市场拓展，已对接国内外主流液冷系统方案供应商开展送样及小批量销售。\n3、据2026年8月28日半年度报告，公司发布面向专业营销场景的多智能体协作系统CubSwarm；据2026年10月8日互动易，利欧数字AI创意工厂已推出短视频广告生产工具。\n\n（免责声明：本内容由AI技术搜集公开信息总结生成，仅供参考，不构成投资建议，以上市公司公告为准）"
+      },
+      {
+        "rank": 8,
+        "code": "000066",
+        "name": "中国长城",
+        "change_pct": -8.73,
+        "hot_score_wan": 39.6,
+        "tags": [
+          "东数西算(算力)",
+          "AI PC"
+        ],
+        "analyse": ""
+      },
+      {
+        "rank": 9,
+        "code": "000062",
+        "name": "深圳华强",
+        "change_pct": -2.86,
+        "hot_score_wan": 34.1,
+        "tags": [
+          "华为昇腾",
+          "华为海思概念股"
+        ],
+        "analyse": ""
+      },
+      {
+        "rank": 10,
+        "code": "000536",
+        "name": "华映科技",
+        "change_pct": 2.75,
+        "hot_score_wan": 30.6,
+        "tags": [
+          "华为概念",
+          "福建自贸区"
+        ],
+        "analyse": ""
+      },
+      {
+        "rank": 11,
+        "code": "000525",
+        "name": "红太阳",
+        "change_pct": 10.1,
+        "hot_score_wan": 28.9,
+        "tags": [
+          "草甘膦",
+          "农村电商"
+        ],
+        "analyse": "1、据2026年11月30日互动易，公司坚持“一体两翼”战略，将合成生物作为重要发展方向，已布局多杀菌素、BT蛋白、聚赖氨酸、双丙环虫酯等方向，相关发酵类项目多处于工艺验证或中试早期阶段。\n2、据2026年11月30日互动易，农业农村部等四部门印发《全国农药产业发展“十五五”规划》，提出严控产能无序扩张、限制低水平重复建设，公司拥有吡啶碱全产业链及多条核心产品登记资源。\n3、据2026年11月3日现场参观，公司为A股唯一以吡啶碱、百草枯为主业的上市公司，全球百草枯单品主要生产企业仅5家，公司全球占比约60%。\n\n（免责声明：本内容由AI技术搜集公开信息总结生成，仅供参考，不构成投资建议，以上市公司公告为准）"
+      },
+      {
+        "rank": 12,
+        "code": "002579",
+        "name": "中京电子",
+        "change_pct": -1.47,
+        "hot_score_wan": 28.0,
+        "tags": [
+          "共封装光学(CPO)",
+          "PCB概念"
+        ],
+        "analyse": ""
+      },
+      {
+        "rank": 13,
+        "code": "000530",
+        "name": "冰山冷热",
+        "change_pct": -0.09,
+        "hot_score_wan": 24.6,
+        "tags": [
+          "冰雪产业",
+          "无人零售"
+        ],
+        "analyse": ""
+      },
+      {
+        "rank": 14,
+        "code": "002642",
+        "name": "荣联科技",
+        "change_pct": -8.55,
+        "hot_score_wan": 23.4,
+        "tags": [
+          "华为鲲鹏",
+          "华为昇腾"
+        ],
+        "analyse": ""
+      },
+      {
+        "rank": 15,
+        "code": "600467",
+        "name": "好当家",
+        "change_pct": 10.07,
+        "hot_score_wan": 21.7,
+        "tags": [
+          "预制菜",
+          "中韩自贸区"
+        ],
+        "analyse": "行业原因：\n据广发证券11月29日研报，10月水产料需求较三季度温和改善，进口鱼粉报价突破前高至26000元/吨，成本压力下水产料企业提价传导预期升温。\n公司原因：\n1、据2026年12月8日股票交易异常波动公告，公司生产经营正常，内外部经营环境未发生重大变化，经自查及问询控股股东、实控人，不存在应披露而未披露的重大事项，未发现对公司股价有重大影响的媒体报道、市场传闻或热点概念。\n2、据2026年4月24日年报，公司拥有5万亩围堰精养殖海域、130万平方米现代化海参育苗车间，为国内最大的“有机刺参”育苗基地，形成育种育苗至销售服务的海参全产业链体系。\n3、据2026年5月12日股东会会议资料，公司食品加工业聚焦冷冻预制菜与保健类产品，冷冻预制菜业务依托现有出口优势并优化营销拓展国内市场。\n\n（免责声明：本内容由AI技术搜集公开信息总结生成，仅供参考，不构成投资建议，以上市公司公告为准）"
+      },
+      {
+        "rank": 16,
+        "code": "002268",
+        "name": "电科网安",
+        "change_pct": 10.0,
+        "hot_score_wan": 21.0,
+        "tags": [
+          "财税数字化",
+          "数字货币"
+        ],
+        "analyse": "1、据财闻2026年12月7日报道，OpenAI与Anthropic正将自身系统向后量子密码迁移的时间从原定的数年后大幅提前至2027年上半年；据2026年8月27日半年报，公司攻关抗量子密码实现技术，启动抗量子密码机等产品研制，并编制抗量子密码迁移总体方案。\n2、据2026年12月5日股票交易异常波动公告，国内抗量子算法标准尚未正式发布，公司量子信息安全领域新业务均尚在布局、培育期，目前尚未产生业务收入；据2025年年度报告，公司已推出JW1713型抗量子密码芯片，推进更高性能抗量子芯片型号研制。\n3、据2026年11月17日互动易，公司坚定布局密码、网络安全和数据安全三大板块。\n4、公司属于国有企业。公司的最终控制人为中国电子科技集团有限公司。\n\n（免责声明：本内容由AI技术搜集公开信息总结生成，仅供参考，不构成投资建议，以上市公司公告为准）"
+      },
+      {
+        "rank": 17,
+        "code": "002197",
+        "name": "证通电子",
+        "change_pct": 4.32,
+        "hot_score_wan": 20.9,
+        "tags": [
+          "数字水印",
+          "网络安全"
+        ],
+        "analyse": ""
+      },
+      {
+        "rank": 18,
+        "code": "000521",
+        "name": "长虹美菱",
+        "change_pct": 9.96,
+        "hot_score_wan": 20.6,
+        "tags": [
+          "高股息精选",
+          "冷链物流"
+        ],
+        "analyse": "行业原因：\n据新华社，中共中央政治局12月7日召开会议，分析研究2027年经济工作。针对明年的扩大内需工作，会议提到，要培育和激发内需潜力，推动消费扩容提质，促进投资止跌回稳。\n公司原因：\n1、据上海证券报2026年12月2日报道，12月1日京东与美菱洗衣机战略合作暨筒筒净上市发布会举行，美菱发布新品筒筒净洗衣机，双方开创“三位一体”战略合作新模式，首销目标定在10万台。\n2、据2026年12月8日股票交易异常波动公告，控股股东四川长虹一致行动人香港长虹增持计划正在实施，截至公告披露日累计增持公司B股1452.95万股，约占总股本1.41%。\n3、据2026年12月3日投资者关系管理信息，公司滚筒产品围绕内外全自洁技术构建全自洁系列产品矩阵。\n4、据2025年4月7日四川长虹微信公众号，长虹美菱与量子企业国盾量子一起研发量子工业网关，将量子技术赋能智能制造。\n\n（免责声明：本内容由AI技术搜集公开信息总结生成，仅供参考，不构成投资建议，以上市公司公告为准）"
+      },
+      {
+        "rank": 19,
+        "code": "000034",
+        "name": "神州数码",
+        "change_pct": -8.02,
+        "hot_score_wan": 19.2,
+        "tags": [
+          "华为昇腾",
+          "网络安全"
+        ],
+        "analyse": ""
+      },
+      {
+        "rank": 20,
+        "code": "002685",
+        "name": "华东重机",
+        "change_pct": 4.32,
+        "hot_score_wan": 18.9,
+        "tags": [
+          "新型工业化",
+          "传感器"
+        ],
+        "analyse": ""
+      }
+    ],
+    "top_turnover": {
+      "summary": {
+        "avg_change_pct": 1.74,
+        "up_count": 14,
+        "down_count": 6,
+        "total_amount_yi": 1633.2
+      },
+      "stocks": [
+        {
+          "rank": 1,
+          "code": "300308",
+          "name": "中际旭创",
+          "price": 417.0,
+          "change_pct": 1.81,
+          "amount_yi": 137.47,
+          "turnover_pct": 3.02,
+          "industry": "通信设备"
+        },
+        {
+          "rank": 2,
+          "code": "300502",
+          "name": "新易盛",
+          "price": 185.21,
+          "change_pct": 2.54,
+          "amount_yi": 130.77,
+          "turnover_pct": 5.72,
+          "industry": "通信设备"
+        },
+        {
+          "rank": 3,
+          "code": "002261",
+          "name": "拓维信息",
+          "price": 35.56,
+          "change_pct": 7.76,
+          "amount_yi": 114.03,
+          "turnover_pct": 29.55,
+          "industry": "软件开发"
+        },
+        {
+          "rank": 4,
+          "code": "600410",
+          "name": "华胜天成",
+          "price": 29.77,
+          "change_pct": 4.49,
+          "amount_yi": 107.93,
+          "turnover_pct": 33.91,
+          "industry": "IT服务Ⅱ"
+        },
+        {
+          "rank": 5,
+          "code": "688825",
+          "name": "长鑫科技",
+          "price": 39.9,
+          "change_pct": 2.31,
+          "amount_yi": 100.86,
+          "turnover_pct": 5.75,
+          "industry": "半导体"
+        },
+        {
+          "rank": 6,
+          "code": "688256",
+          "name": "寒武纪",
+          "price": 1003.6,
+          "change_pct": -0.14,
+          "amount_yi": 90.34,
+          "turnover_pct": 1.44,
+          "industry": "半导体"
+        },
+        {
+          "rank": 7,
+          "code": "300750",
+          "name": "宁德时代",
+          "price": 201.25,
+          "change_pct": -2.21,
+          "amount_yi": 87.35,
+          "turnover_pct": 1.01,
+          "industry": "电池"
+        },
+        {
+          "rank": 8,
+          "code": "000158",
+          "name": "常山北明",
+          "price": 25.0,
+          "change_pct": 5.4,
+          "amount_yi": 79.39,
+          "turnover_pct": 20.64,
+          "industry": "IT服务Ⅱ"
+        },
+        {
+          "rank": 9,
+          "code": "002384",
+          "name": "东山精密",
+          "price": 74.98,
+          "change_pct": 2.92,
+          "amount_yi": 77.08,
+          "turnover_pct": 7.54,
+          "industry": "元件"
+        },
+        {
+          "rank": 10,
+          "code": "600839",
+          "name": "四川长虹",
+          "price": 9.38,
+          "change_pct": 1.3,
+          "amount_yi": 76.27,
+          "turnover_pct": 18.48,
+          "industry": "黑色家电"
+        },
+        {
+          "rank": 11,
+          "code": "300394",
+          "name": "天孚通信",
+          "price": 140.0,
+          "change_pct": 6.01,
+          "amount_yi": 71.34,
+          "turnover_pct": 4.79,
+          "industry": "通信设备"
+        },
+        {
+          "rank": 12,
+          "code": "688795",
+          "name": "摩尔线程-U",
+          "price": 308.44,
+          "change_pct": 8.21,
+          "amount_yi": 69.5,
+          "turnover_pct": 9.52,
+          "industry": "半导体"
+        },
+        {
+          "rank": 13,
+          "code": "688041",
+          "name": "海光信息",
+          "price": 204.48,
+          "change_pct": 5.95,
+          "amount_yi": 68.02,
+          "turnover_pct": 1.46,
+          "industry": "半导体"
+        },
+        {
+          "rank": 14,
+          "code": "688012",
+          "name": "中微公司",
+          "price": 271.01,
+          "change_pct": -0.36,
+          "amount_yi": 66.96,
+          "turnover_pct": 2.64,
+          "industry": "半导体"
+        },
+        {
+          "rank": 15,
+          "code": "603986",
+          "name": "兆易创新",
+          "price": 225.68,
+          "change_pct": 3.29,
+          "amount_yi": 64.14,
+          "turnover_pct": 4.32,
+          "industry": "半导体"
+        },
+        {
+          "rank": 16,
+          "code": "600519",
+          "name": "贵州茅台",
+          "price": 1502.0,
+          "change_pct": -2.01,
+          "amount_yi": 61.14,
+          "turnover_pct": 0.32,
+          "industry": "白酒Ⅱ"
+        },
+        {
+          "rank": 17,
+          "code": "601899",
+          "name": "紫金矿业",
+          "price": 24.85,
+          "change_pct": 2.05,
+          "amount_yi": 58.97,
+          "turnover_pct": 1.16,
+          "industry": "工业金属"
+        },
+        {
+          "rank": 18,
+          "code": "000034",
+          "name": "神州数码",
+          "price": 26.95,
+          "change_pct": -8.02,
+          "amount_yi": 58.75,
+          "turnover_pct": 25.8,
+          "industry": "IT服务Ⅱ"
+        },
+        {
+          "rank": 19,
+          "code": "000066",
+          "name": "中国长城",
+          "price": 13.28,
+          "change_pct": -8.73,
+          "amount_yi": 57.0,
+          "turnover_pct": 13.3,
+          "industry": "计算机设备"
+        },
+        {
+          "rank": 20,
+          "code": "688347",
+          "name": "华虹宏力",
+          "price": 213.15,
+          "change_pct": 2.29,
+          "amount_yi": 55.87,
+          "turnover_pct": 6.56,
+          "industry": "半导体"
+        }
+      ]
+    }
+  },
+  "telegram": {
+    "channels": [
+      {
+        "id": "clsvip",
+        "name": "财联社VIP文章分享",
+        "kept": 20,
+        "rule_filtered": 0
+      },
+      {
+        "id": "hgclhyyb",
+        "name": "股市宏观策略行业研报",
+        "kept": 20,
+        "rule_filtered": 0
+      },
+      {
+        "id": "ttzt888",
+        "name": "游资都在看的研报",
+        "kept": 5,
+        "rule_filtered": 1
+      }
+    ],
+    "stats": {
+      "kept_messages": 38,
+      "rule_filtered_ads": 1,
+      "ai_filtered_ads": 7,
+      "total_images": 6
+    },
+    "ai_report": {
+      "status": "ok",
+      "model": "gemini-3.1-flash-lite",
+      "daily_brief": "今日市场呈现普涨修复态势，三大指数均涨超1%，超5200只个股上涨。半导体、机器人、量子科技及大消费板块表现活跃，市场短线情绪显著回暖，成交额维持在1.5万亿以上，但量能未持续放大，板块轮动节奏较快。",
+      "themes": [
+        {
+          "name": "半导体与国产算力",
+          "logic": "昇腾开源大会临近，CANN开源推动软件生态适配，叠加国产算力承接海外需求，行业进入规模化部署期。",
+          "tickers": [
+            "海光信息",
+            "瑞芯微",
+            "捷荣技术",
+            "拓维信息"
+          ]
+        },
+        {
+          "name": "人形机器人",
+          "logic": "马斯克产能目标催化，叠加物理AI商业化预期，核心零部件（丝杠、传感器、电机）及本体厂商迎来布局窗口。",
+          "tickers": [
+            "新疆火炬",
+            "恒帅股份",
+            "双环传动",
+            "恒立液压"
+          ]
+        },
+        {
+          "name": "量子科技",
+          "logic": "政策与技术双轮驱动，板块高位分歧后低位品种补涨，电科网安成为市场高度板，带动板块情绪。",
+          "tickers": [
+            "电科网安",
+            "吉大正元",
+            "长虹美菱"
+          ]
+        },
+        {
+          "name": "大消费与水产",
+          "logic": "秘鲁鱼粉价格创历史新高，叠加内需政策预期，水产及食品饮料板块持续活跃。",
+          "tickers": [
+            "东方海洋",
+            "獐子岛",
+            "百洋股份",
+            "西安饮食"
+          ]
+        }
+      ],
+      "image_insights": [
+        {
+          "message_id": "hgclhyyb/75641",
+          "channel_name": "股市宏观策略行业研报",
+          "published_at": "2026-12-08 16:45",
+          "url": "https://t.me/hgclhyyb/75641",
+          "images": [
+            "https://cdn4.telesco.pe/file/bGBgJBJL8bCYNgfUYRgaC7EyNfuYrZM7h_EcUerF8mhH-W60XW6DHqLPvPf-3OiAFOhRyEazh0i4SWPCOFIoC8Nij88LHYngqiRjcBv5TUBKUpMsfB1I36I7IG3LDrbs3XyJmXyMESHEOLeZ0-U2PvcLxQQvR200Mqg1qhxWxweFWczpHWFebh5tfe7MvRNVd8hi8-oekF8V43VuhUVab65y92SXHNyeD7nIoABk9CBiRUBRv0sQyB3C3HBuGZv-NvLxaLA5FCegaHN5TovKsroA2gTkwy_TKM7fjfrKsxvt31YEJl7iIqAElyfq3wShoX43YKSMKOpnLihFbKfznw.jpg"
+          ],
+          "title": "市场普涨，题材板块轮动活跃",
+          "category": "涨停梯队",
+          "key_points": [
+            "市场赚钱效应显著，超5200只个股上涨，逾百股涨停",
+            "半导体产业链集体走强，华为算力、量子科技概念表现活跃",
+            "大消费与机器人板块持续升温，短线题材百花齐放",
+            "量能未持续递增，需关注热点轮动节奏与板块承接力"
+          ],
+          "tickers": [
+            "博通集成",
+            "瑞芯微",
+            "捷荣技术",
+            "拓维信息",
+            "电科网安",
+            "新疆火炬"
+          ]
+        },
+        {
+          "message_id": "hgclhyyb/75640",
+          "channel_name": "股市宏观策略行业研报",
+          "published_at": "2026-12-08 16:29",
+          "url": "https://t.me/hgclhyyb/75640",
+          "images": [
+            "https://cdn4.telesco.pe/file/Scbzm4nj1qRPc5iwvwNQWYeo6n_bO-7pLC6H87Lh3UHWrW-TkiWzUmhzlVXZ_kHtnOgBcYp5hJM48ZFX4N0UJntzKGL6cf1yONNkuw_5uhiY5_gUze_62ILZjEeRzi6PP0WqLFjgiOlFZLAcY7HejJ_LN__jYDlsEmsowhYE-ivGPeSUGjUofTFSWWmpAADV7bv8tFp_JUe7s89Vwto8-RviL8mWJwNeTKOfgnpCIFHmwtoVXLq6CvPq3jc4HDlO-cSzZuDcV70C5dJDCwSq01UOneXbYwrJH5__SBDZFr0KUbTEHNGHMR5hFDy-OXqe6gVIRiYrMCqbnoSiUpza5A.jpg"
+          ],
+          "title": "今日连板股分析与市场复盘",
+          "category": "涨停梯队",
+          "key_points": [
+            "市场情绪活跃，超5200股上涨，中证2000指数涨超4%。",
+            "连板股晋级率40%，电科网安晋级4连板成为新高度。",
+            "量子科技及华为概念分歧，机器人概念回暖，水产板块受鱼粉涨价驱动走强。"
+          ],
+          "tickers": [
+            "东方海洋",
+            "电科网安",
+            "格尔软件",
+            "新疆火炬",
+            "獐子岛",
+            "海天瑞声"
+          ]
+        },
+        {
+          "message_id": "hgclhyyb/75639",
+          "channel_name": "股市宏观策略行业研报",
+          "published_at": "2026-12-08 15:45",
+          "url": "https://t.me/hgclhyyb/75639",
+          "images": [
+            "https://cdn4.telesco.pe/file/FpVv0cnvyzGhU_Q3M6pzHk1wTO7ustmn6MfpNpBQq28GQfIOdGiMDVB7-S569YPyovvXiGZrtAmVJWqQECDJh_DJlVoQE5gxH7Gd0GG2x389C5PbBVMnYj75SOsW1yH7GyUMPw0oUz1Oz3IIa7S_TDPmwdAsE4sQXcMVX3BQ29lA53mQfhMelupplIt2kygccokMGomic0f-12TygtfKE9DnwsFb3yV4E36rhSQAw7d49A2JqOx0s2f3e-8e5rCIpq9bDC9zGCvdmCAgwv45I5P6re1cPC-r57jr0z5Sc75fAeYA9v8_s9G_lkpa42CeTBH849Af4j2eZbCsI2Ko0Q.jpg"
+          ],
+          "title": "今日五大投资舆情热点汇总",
+          "category": "宏观策略",
+          "key_points": [
+            "政策面：政治局会议强调激发内需潜力，促进投资止跌回稳。",
+            "产业面：马斯克称人形机器人2027年实现百万台规模化生产。",
+            "科技面：ITER首个诊断屏蔽模块交付，国产算力昇腾进入规模化部署。",
+            "商品面：秘鲁鱼粉价格创历史新高，国内水产饲料开启涨价潮。"
+          ],
+          "tickers": [
+            "泛消费",
+            "人形机器人",
+            "核聚变",
+            "华为昇腾",
+            "水产饲料"
+          ]
+        },
+        {
+          "message_id": "hgclhyyb/75638",
+          "channel_name": "股市宏观策略行业研报",
+          "published_at": "2026-12-08 15:39",
+          "url": "https://t.me/hgclhyyb/75638",
+          "images": [
+            "https://cdn4.telesco.pe/file/uQWAcexSEbs-SvvsPBPGO8JJOw3QHgeAltfDSdYHlQRLM-M-1yeRn5MkfQUOUXuLi18umo-hXu3aMU_3AIs0Bp_sAsF2uwMcMM-4Rf24c8UiLetKroaN8ThasjhMoNWjGveXeCendAKM-vHPyMGnlChJRHacwVt2XHcHsXCkSfUm6ER0wEJYovVAKPNQOXML6Z1-kGHlcy0RdAGuYb5dg78ghktS6pkr9bRfg3aHHWzTBlLZLOHTnpCxsBE9-AXkXrnahPfGfprZAwrzcbbAHEU17YpZfGx66UdfvJIEeNRk2VfTVs8a1rWe2Ug5Lfoef6pS8j2h7nZI0ET97IBclg.jpg"
+          ],
+          "title": "美国各年龄段居民债务结构分析",
+          "category": "宏观策略",
+          "key_points": [
+            "截至2026年Q3，美国居民未偿还债务总额达19.1万亿美元。",
+            "18-29岁人群债务以学生贷款和车贷为主，占比合计达45%。",
+            "30岁及以上人群债务结构高度集中，房贷占比均在70%左右。",
+            "40-49岁群体债务规模最大，总额达5万亿美元。"
+          ],
+          "tickers": []
+        },
+        {
+          "message_id": "hgclhyyb/75634",
+          "channel_name": "股市宏观策略行业研报",
+          "published_at": "2026-12-08 15:24",
+          "url": "https://t.me/hgclhyyb/75634",
+          "images": [
+            "https://cdn4.telesco.pe/file/Wctnm4k2F9b1ArWG8KZnn9KeKI0u6NV75M7DqYFuIgLU9eMi_pOJcyMlVCZALMCFo6e8tE7LD2iw5XXj2IIXLL25TZ9DyWEccnNCG7uTELPBCzxRG0ktvpYccjF_RQHvSNRyJWUOgWI-hyGRn7G8PVsrRmCUw-te7NHJidJN6CoZ5DXuaoS9NbGIaLFnfn0sUmE1kLlm4yk-PJoDzsqZdlF1mUdU9T4T4YNk9GDeJCYPgjREqfd16_BqQAfXq-nE2ymbKvUp2dCemihG3i4gWFvgOoWGA2qmVwBfLPRA1RTi7hVrS2gwD2VyJZvmrw_UTLFmyRtJ2LXT-tWIz38FRw.jpg"
+          ],
+          "title": "12月8日A股市场涨停复盘",
+          "category": "涨停梯队",
+          "key_points": [
+            "全市场共108股涨停，连板股13只",
+            "封板率达81%，市场情绪活跃",
+            "焦点股：东方海洋、电科网安、新疆火炬"
+          ],
+          "tickers": [
+            "东方海洋",
+            "电科网安",
+            "新疆火炬"
+          ]
+        },
+        {
+          "message_id": "hgclhyyb/75631",
+          "channel_name": "股市宏观策略行业研报",
+          "published_at": "2026-12-08 15:03",
+          "url": "https://t.me/hgclhyyb/75631",
+          "images": [
+            "https://cdn4.telesco.pe/file/rXjVPpouOlLc7JKHiGs18RTu8p1DNDQ9r9LaM3Kxdb3le7HeUiqTnE8S2rbwmN22_YdGAKrTZM8a_NhSLs2A_z_QnGAhbtfAb6JCzD2mnTThenwWcYj-2J7nI6WjTKYtWK5LCVDkwbjMYZ_DvtdKIiDXyiDWuw6wXOiI0BzUYihMwvpbOQL2WnfY03nHtXfztV4FdPZwSs8PonoDF4sm-joXvl7PUWsWi_O6EEA5rQDSX2Nk_7tsOzuquwUGdTkiZixquNu36gk8LseCZxqu4MuDZ-duqgTOhLcw2gVnPQQQrXFOjT7BKdnIr2d3nMi4UZe1-g5EfzMU2FhLBqmCdw.jpg"
+          ],
+          "title": "A股三大指数集体大涨超1%",
+          "category": "板块数据",
+          "key_points": [
+            "三大指数均涨超1%，科创50涨超2.5%，全市场超5200只个股上涨",
+            "两市成交额1.56万亿，中小盘股表现强势",
+            "大消费、大飞机、可控核聚变及机器人板块活跃",
+            "银行板块走势较弱，出现震荡回落"
+          ],
+          "tickers": [
+            "西安饮食",
+            "航发科技",
+            "兰石重装",
+            "四川黄金",
+            "鹿山新材",
+            "交通银行"
+          ]
+        }
+      ],
+      "ai_filtered_ad_ids": [
+        "clsvip/38137",
+        "clsvip/38145",
+        "clsvip/38146",
+        "clsvip/38147",
+        "hgclhyyb/75643",
+        "hgclhyyb/75646",
+        "ttzt888/6102"
+      ]
+    },
+    "messages": [
+      {
+        "id": "ttzt888/6113",
+        "channel_id": "ttzt888",
+        "channel_name": "游资都在看的研报",
+        "url": "https://t.me/ttzt888/6113",
+        "published_at": "2026-12-08 18:53",
+        "timestamp": 1796727236,
+        "text": "#乳酸、PLA接连提价、3D打印带动聚合级乳酸需求高增 【东北化工20261208】\n📈#从乳酸到PLA树脂、26Q4以来产业链报价接连上调。12月8日，京粮龙江将#聚合材料级乳酸报价调至11500元/吨，当日起执行。此前，金丹体系于10月10日、23日分别上调乳酸全系、丙交酯报价8%、10%；11月14日、22日和29日，聚合级乳酸、L-丙交酯和PLA树脂报价依次上调，涨幅均为10%。\n🚀#3D打印耗材需求增长、带动PLA树脂销量提升。2026年1-10月，我国3D打印设备产量同比+64.6%，3D打印机出口约681万台，同比+95.3%。新机出货带动线材首购，存量设备带来持续复购。26H1海正生材3D打印用PLA销量同比增长约169%，明显高于同期PLA树脂总销量57%的增速。根据三绿科技招股书，全球消费级FDM线材出货量有望由2025年的9.1万吨增至2031年的约150万吨，年均复合增速约60%。\n[太阳]#PLA装置增产带动乳酸外采需求、2027年聚合级乳酸外售市场或将趋紧。根据三绿科技招股书，2026年至2027年，全球消费级FDM线材出货量预计由16.3万吨增至27.9万吨。按PLA占线材重量的70%、每吨PLA消耗约1.4吨聚合级乳酸计算，对应的#聚合级乳酸需求预计由16.0万吨增至27.3万吨。国内部分乳酸用于配套生产PLA，外售供应商包括金丹科技、河南星汉、京粮龙江等。海创达一期7.5万吨/年PLA产线已于2026年5月投产。上游山东禾承一期10万吨/年乳酸项目预计2027年中投产，金丹科技25万吨/年高纯L-乳酸项目于2026年11月进入环评审批公示阶段。随着已投产的PLA产线提升负荷，乳酸的外采需求可能先于原料的新增供应释放，2027年国内乳酸外售市场或将趋紧。\n📣风险提示：3D打印需求不及预期，原料价格波动风险，行业竞争加剧等。\n☎️联系人：喻杰S0550524050004、徐泽豪S0550126070009 详情欢迎交流！",
+        "images": [],
+        "ai_tag": "风口研报",
+        "ai_summary": "PLA树脂产业链提价，3D打印需求带动乳酸高增长。"
+      },
+      {
+        "id": "ttzt888/6112",
+        "channel_id": "ttzt888",
+        "channel_name": "游资都在看的研报",
+        "url": "https://t.me/ttzt888/6112",
+        "published_at": "2026-12-08 18:53",
+        "timestamp": 1796727231,
+        "text": "❗️【天风电新】机器人观点再更新：聚焦模型变化+bottleneck环节-1208\n———————————\n机器人在上周新一轮博弈特斯拉催化下，走的相对纠结。如今催化博弈结束，作为AI最大突破点，往明年看仍值得重点布局。\n#选票逻辑，我们第一要义仍是模型变化（对应本体机会），其次bottleneck在哪里投资机会就在哪里，数采链bottleneck为真机数据（触觉、力），T链bottleneck为灵巧手（卡点是磨损+传感+散热，高价值电机+丝杠）。\n#具体环节和标的如下：\n✔️本体：近期表现相对弱势，建议重视，首选【上纬】（稀缺大脑品种），其次【宇树】（S0卡位第一），建议关注优必选。\n✔️端侧芯片：卡位S1带宽瓶颈的国产替代龙头【瑞芯微】。\n✔️数采链-真机数据：触觉【福莱新材】【模塑科技】、天机链-力传感【安培龙】、零部件+组装【长盈】。\n✔️T链-灵巧手和散热：腱绳蠕变和磨损：拉力传感器【安培龙】、Peek小套筒【恒勃】+散热【同星科技】。其他：丝杠+小总成期权【浙江荣泰】，电机【拓普】。\n———————————\n欢迎交流：孙潇雅/张童童/张嘉豪/董振",
+        "images": [],
+        "ai_tag": "风口研报",
+        "ai_summary": "机器人博弈期结束，关注模型变化及灵巧手等瓶颈环节。"
+      },
+      {
+        "id": "ttzt888/6111",
+        "channel_id": "ttzt888",
+        "channel_name": "游资都在看的研报",
+        "url": "https://t.me/ttzt888/6111",
+        "published_at": "2026-12-08 18:53",
+        "timestamp": 1796727227,
+        "text": "工信部：要加快建设全球领先的信息基础设施体系 推进卫星互联网与地面网络等深度融合",
+        "images": [],
+        "ai_tag": "电报解读",
+        "ai_summary": "工信部：加快建设信息基础设施，推进卫星互联网融合。"
+      },
+      {
+        "id": "hgclhyyb/75648",
+        "channel_id": "hgclhyyb",
+        "channel_name": "股市宏观策略行业研报",
+        "url": "https://t.me/hgclhyyb/75648",
+        "published_at": "2026-12-08 17:55",
+        "timestamp": 1796723710,
+        "text": "【快评：黄白线分化明显 中小盘股走势较强】\n市场午后维持震荡，深成指、创业板指涨超1%，沪指涨近1%。黄白线分化明显，中小盘股走势较强，微盘股指数涨超3.5%。成交量方面，第一个小时两市放量141亿，预计两市全天成交1.57万亿。题材延续轮动，零售南宁百货涨停；水产百洋股份封涨停；算力芯片海光信息、摩尔线程；澜起科技冲高回落；量子科技概念午后回暖，电科网安涨超9%，吉大正元再度翻红，早盘一度触及跌停。短线情绪小幅分化，连板股晋级率为30%，连板高度降至3板，博菲电气、四通股份、三佳科技、锋龙股份炸板回落。",
+        "images": [],
+        "ai_tag": "连板复盘",
+        "ai_summary": "市场震荡反弹，中小盘股走强，题材轮动活跃。"
+      },
+      {
+        "id": "hgclhyyb/75647",
+        "channel_id": "hgclhyyb",
+        "channel_name": "股市宏观策略行业研报",
+        "url": "https://t.me/hgclhyyb/75647",
+        "published_at": "2026-12-08 17:55",
+        "timestamp": 1796723709,
+        "text": "财联社12月8日电，今日全市场共108股涨停，连板股总数13只，25股封板未遂，封板率为81%（不含ST股、退市股）。焦点股方面，水产板块东方海洋13天7板，量子科技概念股电科网安7天5板，机器人概念股新疆火炬8天5板。",
+        "images": [],
+        "ai_tag": "连板复盘",
+        "ai_summary": "全市场百股涨停，连板股晋级率回升，焦点股表现强势。"
+      },
+      {
+        "id": "hgclhyyb/75644",
+        "channel_id": "hgclhyyb",
+        "channel_name": "股市宏观策略行业研报",
+        "url": "https://t.me/hgclhyyb/75644",
+        "published_at": "2026-12-08 17:55",
+        "timestamp": 1796723708,
+        "text": "【今日连板股分析：连板股晋级率40% 东方海洋13天7板】\n今日共108股涨停，连板股总数13只，其中三连板及以上个股4只，上一交易日共10只连板股，连板股晋级率40%（不含ST股、退市股）。个股方面，全市场超5200只个股上涨，小微盘个股大幅跑赢权重，中证2000指数涨超4%，题材股表现活跃。板块方面，近期最热门的量子科技及华为概念股早盘皆遭遇分歧，高位的格尔软件开盘后快速跳水，深圳华强、华映科技、证通电子、吉大正元等早盘一度跌停。相对位置更低的电科网安晋级4连板，成为市场新的高度板，长虹美菱、华立股份、捷荣技术也获得资金接力均成功2进3；经历了深幅调整的机器人概念回暖，新疆火炬走出8天5板，华翔股份、新坐标、夏厦精密均2连板，欧克科技4天2板，兆丰股份、海天瑞声、华辰装备等20cm涨停；东方海洋走出13天7板再次带动水产板块走强，獐子岛4天2板，好当家、百洋股份涨停，消息面上，截至2026年12月，秘鲁超级蒸汽鱼粉报价已从年初的约1.9万元/吨一路飙升至2.64万–2.65万元/吨，创下历史新高。",
+        "images": [],
+        "ai_tag": "连板复盘",
+        "ai_summary": "连板股晋级率40%，机器人与水产板块表现亮眼。"
+      },
+      {
+        "id": "hgclhyyb/75645",
+        "channel_id": "hgclhyyb",
+        "channel_name": "股市宏观策略行业研报",
+        "url": "https://t.me/hgclhyyb/75645",
+        "published_at": "2026-12-08 17:55",
+        "timestamp": 1796723708,
+        "text": "市场主线：市场迎普涨修复 半导体等科技赛道全线回暖\n今日早盘探底回升，三大指数全线上涨，创业板指涨近2%，全市场超5100股飘红。其中半导体产业链全线爆发，先进封装、设备、材料等细分方向同步走强，与此同时，大飞机、黄金、食品饮料等赛道同样表现活跃。经历前期连续震荡整理之后，市场迎来普涨修复，短线风险偏好显著回暖。不过普涨行情之下板块持续性仍存分化，反弹能否进一步拓展空间，需要后续量能配合验证，重点留意哪些赛道能够走出趋势性延续，成为带动指数上行的核心力量。",
+        "images": [],
+        "ai_tag": "宏观策略",
+        "ai_summary": "市场普涨修复，半导体等科技赛道全线回暖。"
+      },
+      {
+        "id": "hgclhyyb/75642",
+        "channel_id": "hgclhyyb",
+        "channel_name": "股市宏观策略行业研报",
+        "url": "https://t.me/hgclhyyb/75642",
+        "published_at": "2026-12-08 17:19",
+        "timestamp": 1796721574,
+        "text": "快讯监控：复牌\n纳指ETF嘉实公告称，本基金二级市场交易价格明显高于基金份额参考净值，出现较大幅度溢价。2026年12月8日，本基金二级市场收盘价为2.011元，收盘时基金份额参考净值（IOPV）为1.6603元。为保护投资者利益，本基金将于2026年12月9日开市起停牌，自当日10:30起复牌，停牌期间赎回业务照常办理。若12月9日溢价幅度未有效回落，本基金有权申请盘中临时停牌、延长停牌时间及连续停牌等措施。",
+        "images": [],
+        "ai_tag": "电报解读",
+        "ai_summary": "纳指ETF嘉实溢价过高，明日开市起停牌并复牌。"
+      },
+      {
+        "id": "hgclhyyb/75641",
+        "channel_id": "hgclhyyb",
+        "channel_name": "股市宏观策略行业研报",
+        "url": "https://t.me/hgclhyyb/75641",
+        "published_at": "2026-12-08 16:45",
+        "timestamp": 1796719527,
+        "text": "【人气板块及个股点评】\n今日市场赚钱效应显著回暖，超5200只个股上涨，逾百股涨停。短线题材呈现百花齐放态势。半导体产业链集体走强，先进制程、算力芯片、端侧芯片等细分方向同步发力，博通集成、瑞芯微涨停，盛合晶微、华海诚科、摩尔线程等标的涨幅居前。华为算力板块探底回升，板块人气再度凝聚，捷荣技术走出3连板，拓维信息、常山北明、证通电子等核心高标延续强势上行结构。量子科技概念再度走强，电科网安走出7天5板，长虹美菱、华立股份斩获3连板，板块情绪持续抬升。大消费板块保持活跃，西安饮食、东方海洋走出5天3板，会稽山收获2连板；机器人概念再度升温，新疆火炬走出8天5板，华翔股份、新坐标、夏厦精密均录得2连板。整体而言，在量能无法持续递增的背景下，想要始终维持普涨或具难度，把握热点轮动节奏、甄别板块承接力度仍是关键。",
+        "images": [
+          "https://cdn4.telesco.pe/file/bGBgJBJL8bCYNgfUYRgaC7EyNfuYrZM7h_EcUerF8mhH-W60XW6DHqLPvPf-3OiAFOhRyEazh0i4SWPCOFIoC8Nij88LHYngqiRjcBv5TUBKUpMsfB1I36I7IG3LDrbs3XyJmXyMESHEOLeZ0-U2PvcLxQQvR200Mqg1qhxWxweFWczpHWFebh5tfe7MvRNVd8hi8-oekF8V43VuhUVab65y92SXHNyeD7nIoABk9CBiRUBRv0sQyB3C3HBuGZv-NvLxaLA5FCegaHN5TovKsroA2gTkwy_TKM7fjfrKsxvt31YEJl7iIqAElyfq3wShoX43YKSMKOpnLihFbKfznw.jpg"
+        ],
+        "ai_tag": "连板复盘",
+        "ai_summary": "赚钱效应回暖，科技与消费板块题材百花齐放。"
+      },
+      {
+        "id": "hgclhyyb/75640",
+        "channel_id": "hgclhyyb",
+        "channel_name": "股市宏观策略行业研报",
+        "url": "https://t.me/hgclhyyb/75640",
+        "published_at": "2026-12-08 16:29",
+        "timestamp": 1796718556,
+        "text": "【今日连板股分析：连板股晋级率40% 东方海洋13天7板】\n今日共108股涨停，连板股总数13只，其中三连板及以上个股4只，上一交易日共10只连板股，连板股晋级率40%（不含ST股、退市股）。个股方面，全市场超5200只个股上涨，小微盘个股大幅跑赢权重，中证2000指数涨超4%，题材股表现活跃。板块方面，近期最热门的量子科技及华为概念股早盘皆遭遇分歧，高位的格尔软件开盘后快速跳水，深圳华强、华映科技、证通电子、吉大正元等早盘一度跌停。相对位置更低的电科网安晋级4连板，成为市场新的高度板，长虹美菱、华立股份、捷荣技术也获得资金接力均成功2进3；经历了深幅调整的机器人概念回暖，新疆火炬走出8天5板，华翔股份、新坐标、夏厦精密均2连板，欧克科技4天2板，兆丰股份、海天瑞声、华辰装备等20cm涨停；东方海洋走出13天7板再次带动水产板块走强，獐子岛4天2板，好当家、百洋股份涨停，消息面上，截至2026年12月，秘鲁超级蒸汽鱼粉报价已从年初的约1.9万元/吨一路飙升至2.64万–2.65万元/吨，创下历史新高。",
+        "images": [
+          "https://cdn4.telesco.pe/file/Scbzm4nj1qRPc5iwvwNQWYeo6n_bO-7pLC6H87Lh3UHWrW-TkiWzUmhzlVXZ_kHtnOgBcYp5hJM48ZFX4N0UJntzKGL6cf1yONNkuw_5uhiY5_gUze_62ILZjEeRzi6PP0WqLFjgiOlFZLAcY7HejJ_LN__jYDlsEmsowhYE-ivGPeSUGjUofTFSWWmpAADV7bv8tFp_JUe7s89Vwto8-RviL8mWJwNeTKOfgnpCIFHmwtoVXLq6CvPq3jc4HDlO-cSzZuDcV70C5dJDCwSq01UOneXbYwrJH5__SBDZFr0KUbTEHNGHMR5hFDy-OXqe6gVIRiYrMCqbnoSiUpza5A.jpg"
+        ],
+        "ai_tag": "连板复盘",
+        "ai_summary": "连板股晋级率40%，水产与机器人概念领涨。"
+      },
+      {
+        "id": "hgclhyyb/75639",
+        "channel_id": "hgclhyyb",
+        "channel_name": "股市宏观策略行业研报",
+        "url": "https://t.me/hgclhyyb/75639",
+        "published_at": "2026-12-08 15:45",
+        "timestamp": 1796715908,
+        "text": "【今日投资舆情热点】\n1）泛消费：政治局会议指出，培育和激发内需潜力，推动消费扩容提质，促进投资止跌回稳。\n2）机器人：马斯克称，人形机器人将于2027年四季度前后实现规模化生产，目标年产能达到100万台。\n3）核聚变：由中国科学院等离子体物理研究所承担研制的国际热核聚变实验堆（ITER）计划迎来关键节点，首个诊断屏蔽模块（DSM）完成制造并交付。\n4）华为昇腾：机构称，以昇腾为代表的国产算力正承接海外Token需求，超节点进入规模化部署阶段。\n5）水产：受厄尔尼诺影响，秘鲁超级鱼粉报价涨破2.6万元/吨，创历史新高；12月初，国内天邦、巨鲸、信海、海童等饲料厂均上调水产料价格。",
+        "images": [
+          "https://cdn4.telesco.pe/file/FpVv0cnvyzGhU_Q3M6pzHk1wTO7ustmn6MfpNpBQq28GQfIOdGiMDVB7-S569YPyovvXiGZrtAmVJWqQECDJh_DJlVoQE5gxH7Gd0GG2x389C5PbBVMnYj75SOsW1yH7GyUMPw0oUz1Oz3IIa7S_TDPmwdAsE4sQXcMVX3BQ29lA53mQfhMelupplIt2kygccokMGomic0f-12TygtfKE9DnwsFb3yV4E36rhSQAw7d49A2JqOx0s2f3e-8e5rCIpq9bDC9zGCvdmCAgwv45I5P6re1cPC-r57jr0z5Sc75fAeYA9v8_s9G_lkpa42CeTBH849Af4j2eZbCsI2Ko0Q.jpg"
+        ],
+        "ai_tag": "行业纪要",
+        "ai_summary": "关注泛消费、机器人、核聚变及国产算力等投资热点。"
+      },
+      {
+        "id": "hgclhyyb/75638",
+        "channel_id": "hgclhyyb",
+        "channel_name": "股市宏观策略行业研报",
+        "url": "https://t.me/hgclhyyb/75638",
+        "published_at": "2026-12-08 15:39",
+        "timestamp": 1796715549,
+        "text": "看图 ：美国各世代债务结构一览：30岁及以上人群房贷占比约七成\n基于纽约联储的数据，截至2026年第三季度，美国居民未偿还债务总额达19.1万亿美元。下图对不同年龄段美国人的债务构成进行细分。 就18至29岁的美国人而言，学生贷款压力突出，学生贷款和汽车贷款占其未偿还债务总额的45%。对于30岁及以上的各个年龄段群体而言，房贷均占其未偿还债务总额的约70%或以上。40至49岁的美国人总共背负着5万亿美元的债务，超过其他任何年龄段群体。",
+        "images": [
+          "https://cdn4.telesco.pe/file/uQWAcexSEbs-SvvsPBPGO8JJOw3QHgeAltfDSdYHlQRLM-M-1yeRn5MkfQUOUXuLi18umo-hXu3aMU_3AIs0Bp_sAsF2uwMcMM-4Rf24c8UiLetKroaN8ThasjhMoNWjGveXeCendAKM-vHPyMGnlChJRHacwVt2XHcHsXCkSfUm6ER0wEJYovVAKPNQOXML6Z1-kGHlcy0RdAGuYb5dg78ghktS6pkr9bRfg3aHHWzTBlLZLOHTnpCxsBE9-AXkXrnahPfGfprZAwrzcbbAHEU17YpZfGx66UdfvJIEeNRk2VfTVs8a1rWe2Ug5Lfoef6pS8j2h7nZI0ET97IBclg.jpg"
+        ],
+        "ai_tag": "宏观策略",
+        "ai_summary": "美国居民债务结构分析，30岁以上人群房贷占比高。"
+      },
+      {
+        "id": "hgclhyyb/75637",
+        "channel_id": "hgclhyyb",
+        "channel_name": "股市宏观策略行业研报",
+        "url": "https://t.me/hgclhyyb/75637",
+        "published_at": "2026-12-08 15:35",
+        "timestamp": 1796715308,
+        "text": "机构：Q3联发科与高通当季芯片出货量均同比下滑超30%\n市场调查机构CounterPoint Research 报告显示，2026年第三季度全球智能手机AP-SoC芯片市场明显承压。报告指出由于存储芯片成本上升，以及手机厂商采取更谨慎的库存管理策略，导致该季度全球智能手机出货量同比下降22%。受此影响，联发科与高通当季芯片出货量均同比下滑超过 30%。中低端市场预计将承受最大压力，厂商可能减少入门级机型，并优化产品组合以保障利润率。",
+        "images": [],
+        "ai_tag": "行业纪要",
+        "ai_summary": "Q3全球手机芯片出货量下滑，中低端市场承压。"
+      },
+      {
+        "id": "hgclhyyb/75636",
+        "channel_id": "hgclhyyb",
+        "channel_name": "股市宏观策略行业研报",
+        "url": "https://t.me/hgclhyyb/75636",
+        "published_at": "2026-12-08 15:28",
+        "timestamp": 1796714908,
+        "text": "德国10月工厂产出下滑2.8%，汽车板块领跌\n#经济指标资讯",
+        "images": [],
+        "ai_tag": "电报解读",
+        "ai_summary": "德国10月工厂产出下滑2.8%，汽车板块领跌。"
+      },
+      {
+        "id": "hgclhyyb/75635",
+        "channel_id": "hgclhyyb",
+        "channel_name": "股市宏观策略行业研报",
+        "url": "https://t.me/hgclhyyb/75635",
+        "published_at": "2026-12-08 15:25",
+        "timestamp": 1796714716,
+        "text": "天风证券 ：未参加2026年第二十四届新财富最佳分析师评选\n天风证券发布澄清声明，天风证券未参加2026年第二十四届新财富最佳分析师评选，亦从未授权任何个人或机构以公司名义参评、报送参评材料。公司不认可本次评选结果，不承认因该评选活动产生的任何嘉奖形式及因此产生的一切费用。活动主办方以本次入围名单名义进行宣传、招商、收费及其他一切行为，均与公司无关。公司已正式向主办方发函，要求立即移除名单中涉及公司及相关分析师的信息，且不会参与本次评选的后续活动。",
+        "images": [],
+        "ai_tag": "电报解读",
+        "ai_summary": "天风证券声明未参加新财富评选，不认可评选结果。"
+      },
+      {
+        "id": "hgclhyyb/75634",
+        "channel_id": "hgclhyyb",
+        "channel_name": "股市宏观策略行业研报",
+        "url": "https://t.me/hgclhyyb/75634",
+        "published_at": "2026-12-08 15:24",
+        "timestamp": 1796714667,
+        "text": "财联社12月8日电，今日全市场共108股涨停，连板股总数13只，25股封板未遂，封板率为81%（不含ST股、退市股）。焦点股方面，水产板块东方海洋13天7板，量子科技概念股电科网安7天5板，机器人概念股新疆火炬8天5板。",
+        "images": [
+          "https://cdn4.telesco.pe/file/Wctnm4k2F9b1ArWG8KZnn9KeKI0u6NV75M7DqYFuIgLU9eMi_pOJcyMlVCZALMCFo6e8tE7LD2iw5XXj2IIXLL25TZ9DyWEccnNCG7uTELPBCzxRG0ktvpYccjF_RQHvSNRyJWUOgWI-hyGRn7G8PVsrRmCUw-te7NHJidJN6CoZ5DXuaoS9NbGIaLFnfn0sUmE1kLlm4yk-PJoDzsqZdlF1mUdU9T4T4YNk9GDeJCYPgjREqfd16_BqQAfXq-nE2ymbKvUp2dCemihG3i4gWFvgOoWGA2qmVwBfLPRA1RTi7hVrS2gwD2VyJZvmrw_UTLFmyRtJ2LXT-tWIz38FRw.jpg"
+        ],
+        "ai_tag": "连板复盘",
+        "ai_summary": "全市场百股涨停，水产与机器人概念股表现突出。"
+      },
+      {
+        "id": "hgclhyyb/75633",
+        "channel_id": "hgclhyyb",
+        "channel_name": "股市宏观策略行业研报",
+        "url": "https://t.me/hgclhyyb/75633",
+        "published_at": "2026-12-08 15:18",
+        "timestamp": 1796714314,
+        "text": "英国11月零售销售额仅增长0.6%，\"黑色星期五\"未能提振消费\n#经济指标资讯",
+        "images": [],
+        "ai_tag": "电报解读",
+        "ai_summary": "英国11月零售销售增长乏力，消费提振不及预期。"
+      },
+      {
+        "id": "hgclhyyb/75632",
+        "channel_id": "hgclhyyb",
+        "channel_name": "股市宏观策略行业研报",
+        "url": "https://t.me/hgclhyyb/75632",
+        "published_at": "2026-12-08 15:09",
+        "timestamp": 1796713789,
+        "text": "花旗 看好中国机器视觉及机器人零部件股，奥普特、双环传动和恒立液压为首选标的\n花旗近日在香港及新加坡与投资者交流后发布研报称，尽管投资者因2028年需求前景不明朗而对AI相关设备股持谨慎态度，但普遍预计物理AI将成为2027年的重要投资主题，其中机器视觉较双足人形机器人具备更为明确的短期商业化前景。\\n个股方面，花旗最看好奥普特，因其在工业机器视觉领域的布局覆盖工业相机、传感器及视觉识别系统等产品，并向感知、运动控制及AI应用拓展，有望直接受益于物理AI的商业化落地。 双环传动位列第二，其精密齿轮及摆线减速器业务有望受益于人形机器人规模化生产带来的传动零部件需求增长。 恒立液压紧随其后，其行星滚柱丝杠产品在人形机器人执行器及精密运动控制系统中具备潜在应用前景。",
+        "images": [],
+        "ai_tag": "风口研报",
+        "ai_summary": "花旗看好机器视觉及机器人零部件，首选奥普特。"
+      },
+      {
+        "id": "hgclhyyb/75631",
+        "channel_id": "hgclhyyb",
+        "channel_name": "股市宏观策略行业研报",
+        "url": "https://t.me/hgclhyyb/75631",
+        "published_at": "2026-12-08 15:03",
+        "timestamp": 1796713439,
+        "text": "收评：三大指数均涨超1% 全市场超百股涨停\n财联社12月8日电，市场震荡反弹，三大指数均涨超1%，科创50指数涨超2.5%。黄白线分化明显，中小盘股走势较强。沪深两市成交额1.56万亿，较上一个交易日缩量166亿。全市场超5200只个股上涨，超百股涨停。盘面上，热点快速轮动，大消费板块表现活跃，西安饮食、东方海洋走出5天3板，会稽山2连板，黑芝麻、均瑶健康、好当家、一鸣食品、獐子岛、百洋股份涨停；大飞机概念震荡拉升，航发科技、博云新材、爱乐达涨停；可控核聚变概念走强，兰石重装、合锻智能、中国铀业、王子新材涨停；黄金概念震荡走高，深中华A、四川黄金、招金黄金涨停；机器人鹿山新材、兆丰股份、圣龙股份、北特科技涨停。下跌方面，银行板块走势较弱，交通银行、农业银行、中信银行等震荡回落。截至收盘，沪指涨1.08%，深成指涨1.59%，创业板指涨1.51%。",
+        "images": [
+          "https://cdn4.telesco.pe/file/rXjVPpouOlLc7JKHiGs18RTu8p1DNDQ9r9LaM3Kxdb3le7HeUiqTnE8S2rbwmN22_YdGAKrTZM8a_NhSLs2A_z_QnGAhbtfAb6JCzD2mnTThenwWcYj-2J7nI6WjTKYtWK5LCVDkwbjMYZ_DvtdKIiDXyiDWuw6wXOiI0BzUYihMwvpbOQL2WnfY03nHtXfztV4FdPZwSs8PonoDF4sm-joXvl7PUWsWi_O6EEA5rQDSX2Nk_7tsOzuquwUGdTkiZixquNu36gk8LseCZxqu4MuDZ-duqgTOhLcw2gVnPQQQrXFOjT7BKdnIr2d3nMi4UZe1-g5EfzMU2FhLBqmCdw.jpg"
+        ],
+        "ai_tag": "连板复盘",
+        "ai_summary": "三大指数涨超1%，超5200股上涨，热点快速轮动。"
+      },
+      {
+        "id": "ttzt888/6095",
+        "channel_id": "ttzt888",
+        "channel_name": "游资都在看的研报",
+        "url": "https://t.me/ttzt888/6095",
+        "published_at": "2026-12-08 15:02",
+        "timestamp": 1796713332,
+        "text": "🔥【昇腾软件生态】12月12日开源软件大会定档，CANN全面开源引爆ISV主线 20261208\n事件： 2026年12月12日，昇腾开源软件大会将在北京举办，主题定为“AI新时代 共建新生态”。核心看点在于昇腾将底层的“黑盒”转化为全行业的“公共基础设施”，重点推进CANN全面开源与基础软件全栈开放，标志着资金与产业焦点正加速从硬件制造向软件适配与推理落地迁移。\n🔥#底层技术开源大幅降低开发门槛，软件生态迎来戴维斯双击\nCANN的全面开源及算子开发体系的完善，直接打破了过往ISV在底层死磕的壁垒，大幅降低了模型迁移、算子优化和行业适配的成本。随着昇腾超节点规模商用，具备集群调度、异构算力管理和训推一体机集成能力的软件伙伴，将更高效地进行软硬件协同调优，从而在运营商和智算中心的集采中抢占先机。",
+        "images": [],
+        "ai_tag": "风口研报",
+        "ai_summary": "昇腾软件大会将召开，CANN开源利好软件生态。"
+      },
+      {
+        "id": "hgclhyyb/75630",
+        "channel_id": "hgclhyyb",
+        "channel_name": "股市宏观策略行业研报",
+        "url": "https://t.me/hgclhyyb/75630",
+        "published_at": "2026-12-08 14:59",
+        "timestamp": 1796713165,
+        "text": "摩根大通 将韩国股指目标位下调42%\n摩根大通策略师下调韩国股市目标点位，下调幅度达42%，原因是市场对人工智能板块投资情绪转差，扭转了今年早些时候连续上调目标的立场。包括Mixo Das在内的策略师在报告中写道，该行将2027年韩国综合指数（Kospi）基准情景目标由12500点下调至7200点；乐观情景目标从6月末设定的15000点下调至9000点。此前在华尔街机构当中，摩根大通是对韩股最为乐观的机构之一，认为韩国企业是全球AI扩产浪潮的受益方。如今市场愈发担忧AI领域融资环境与政策面风险，Kospi自6月创出历史高点以来跌幅已经超过四成，策略师因此重新评估判断。策略师称：“韩国市场最核心的问题依旧是AI周期走向。AI资本开支节奏存在诸多不确定性，市场波动仍处于高位，短期散户情绪大概率持续低迷。”",
+        "images": [],
+        "ai_tag": "宏观策略",
+        "ai_summary": "摩根大通下调韩国股指目标位，担忧AI周期不确定性。"
+      },
+      {
+        "id": "hgclhyyb/75629",
+        "channel_id": "hgclhyyb",
+        "channel_name": "股市宏观策略行业研报",
+        "url": "https://t.me/hgclhyyb/75629",
+        "published_at": "2026-12-08 14:34",
+        "timestamp": 1796711651,
+        "text": "花旗 ：康龙化成加入90日上行催化剂观察，列为首选股\n花旗发表报告指，将康龙化成列为首选股，并纳入90日上行催化剂观察，基于2027年增长能见度高，受惠于更具规模的商业化项目支持，予其“买入”评级，目标价65港元。该行估计，公司CDMO收入于2026年及2027年分别增长33%及33%，并对2027年盈利能力提升具信心，预期管理层将于1月初就新订单及2027年前景提供更多细节。该股现时按2027年市盈增长率1倍交易，该行认为估值吸引。",
+        "images": [],
+        "ai_tag": "风口研报",
+        "ai_summary": "花旗将康龙化成列为首选股，看好其商业化前景。"
+      },
+      {
+        "id": "clsvip/38153",
+        "channel_id": "clsvip",
+        "channel_name": "财联社VIP文章分享",
+        "url": "https://t.me/clsvip/38153",
+        "published_at": "2026-12-08 14:31",
+        "timestamp": 1796711511,
+        "text": "【盘中宝】金额超千亿美元，该行业商业化进入实质兑现期，产业已形成\"授权兑现—研发再投入—新一轮出海\"正向循环，这家企业搭建了技术应用平台\n#莱美药业\n#荣昌生物\n#百普赛斯",
+        "images": [],
+        "ai_tag": "电报解读",
+        "ai_summary": "生物医药商业化进入兑现期，关注相关产业链企业。"
+      },
+      {
+        "id": "clsvip/38152",
+        "channel_id": "clsvip",
+        "channel_name": "财联社VIP文章分享",
+        "url": "https://t.me/clsvip/38152",
+        "published_at": "2026-12-08 14:24",
+        "timestamp": 1796711081,
+        "text": "【电报解读】出口继续保持翻倍增长，这一技术应用在汽车、人形机器人、消费电子等领域拓展，这家公司打破了国外技术垄断\n#爱思凯\n#银禧科技",
+        "images": [],
+        "ai_tag": "电报解读",
+        "ai_summary": "出口保持增长，关注汽车与机器人领域技术应用。"
+      },
+      {
+        "id": "clsvip/38151",
+        "channel_id": "clsvip",
+        "channel_name": "财联社VIP文章分享",
+        "url": "https://t.me/clsvip/38151",
+        "published_at": "2026-12-08 14:21",
+        "timestamp": 1796710900,
+        "text": "【狙击龙虎榜午盘】指数先行带动情绪回暖 市场迎来迟到的修复反弹 攻防轮动下注意节奏把握\n#华盛昌",
+        "images": [],
+        "ai_tag": "连板复盘",
+        "ai_summary": "指数带动情绪回暖，市场迎来修复反弹。"
+      },
+      {
+        "id": "clsvip/38150",
+        "channel_id": "clsvip",
+        "channel_name": "财联社VIP文章分享",
+        "url": "https://t.me/clsvip/38150",
+        "published_at": "2026-12-08 14:19",
+        "timestamp": 1796710745,
+        "text": "【机构调研】这家功率半导体公司各产线持续满负荷运转，SiC业务收入增速逐季提升\n#扬杰科技",
+        "images": [],
+        "ai_tag": "行业纪要",
+        "ai_summary": "功率半导体公司产线满负荷，SiC业务增长强劲。"
+      },
+      {
+        "id": "clsvip/38149",
+        "channel_id": "clsvip",
+        "channel_name": "财联社VIP文章分享",
+        "url": "https://t.me/clsvip/38149",
+        "published_at": "2026-12-08 14:17",
+        "timestamp": 1796710657,
+        "text": "【大佬持仓跟踪】机器人+智能驾驶+汽车，人形机器人、机器狗是重点拓展赛道，ADAS相关业务已通过Waymo、小马智行等适配交样，这家公司汽车客户包括比亚迪、吉利、长城等\n#恒帅股份",
+        "images": [],
+        "ai_tag": "行业纪要",
+        "ai_summary": "机器人与智能驾驶业务拓展，恒帅股份客户多元。"
+      },
+      {
+        "id": "clsvip/38148",
+        "channel_id": "clsvip",
+        "channel_name": "财联社VIP文章分享",
+        "url": "https://t.me/clsvip/38148",
+        "published_at": "2026-12-08 14:15",
+        "timestamp": 1796710536,
+        "text": "【风口研报·公司】这个线上消费公司前三季度净利润翻倍增长、毛利率大幅提升，自有品牌收入占比超50%成为增长主引擎，直播带货渠道复用推动利润释放\n#若羽臣",
+        "images": [],
+        "ai_tag": "风口研报",
+        "ai_summary": "线上消费公司净利翻倍，自有品牌成增长引擎。"
+      },
+      {
+        "id": "clsvip/38144",
+        "channel_id": "clsvip",
+        "channel_name": "财联社VIP文章分享",
+        "url": "https://t.me/clsvip/38144",
+        "published_at": "2026-12-08 11:03",
+        "timestamp": 1796698982,
+        "text": "【盘中宝】这类能源领域工程建设持续推进，2026年以来国内采购进入密集期，这家公司已经为国内外多个重大项目提供产品\n#安泰科技\n#上大股份",
+        "images": [],
+        "ai_tag": "电报解读",
+        "ai_summary": "能源工程建设推进，相关设备供应商进入采购期。"
+      },
+      {
+        "id": "clsvip/38143",
+        "channel_id": "clsvip",
+        "channel_name": "财联社VIP文章分享",
+        "url": "https://t.me/clsvip/38143",
+        "published_at": "2026-12-08 11:01",
+        "timestamp": 1796698888,
+        "text": "【风口研报·公司】公司连接器业务加速升级，客户包括华为、阿里、字节，产能有望在四季度提升\n#华丰科技",
+        "images": [],
+        "ai_tag": "风口研报",
+        "ai_summary": "连接器业务升级，华丰科技产能有望四季度提升。"
+      },
+      {
+        "id": "clsvip/38142",
+        "channel_id": "clsvip",
+        "channel_name": "财联社VIP文章分享",
+        "url": "https://t.me/clsvip/38142",
+        "published_at": "2026-12-08 10:59",
+        "timestamp": 1796698742,
+        "text": "【盘中宝】谷歌、Meta等大厂密集发布新品，该行业商业化落地进程有望提速，多场景渗透率或将提升，这家企业已推出垂直场景产品\n#南兴股份\n#锐捷网络\n#易点天下",
+        "images": [],
+        "ai_tag": "电报解读",
+        "ai_summary": "AI大厂新品频发，商业化落地进程有望提速。"
+      },
+      {
+        "id": "clsvip/38141",
+        "channel_id": "clsvip",
+        "channel_name": "财联社VIP文章分享",
+        "url": "https://t.me/clsvip/38141",
+        "published_at": "2026-12-08 10:40",
+        "timestamp": 1796697615,
+        "text": "【电报解读】英伟达、微软、OpenAI联手推进AI智能体互通，机构称智能体产业链进入确定性成长期，这家公司构建“模组-AIAgent-AI算法”一体化AIoT解决方案\n#移远通信\n#中科金财",
+        "images": [],
+        "ai_tag": "电报解读",
+        "ai_summary": "AI智能体产业链进入成长期，关注一体化解决方案。"
+      },
+      {
+        "id": "clsvip/38140",
+        "channel_id": "clsvip",
+        "channel_name": "财联社VIP文章分享",
+        "url": "https://t.me/clsvip/38140",
+        "published_at": "2026-12-08 10:37",
+        "timestamp": 1796697454,
+        "text": "【九点特供】亚马逊参与蓝色起源超100亿美元融资，分析师认为2026年商业航天产业加速但估值出清，2027年有望迎来估值修复与多重催化；苹果公开招聘，相关技术预计将应用于苹果下一代自研AI服务器处理器",
+        "images": [],
+        "ai_tag": "电报解读",
+        "ai_summary": "商业航天产业加速，2027年有望迎来估值修复。"
+      },
+      {
+        "id": "clsvip/38139",
+        "channel_id": "clsvip",
+        "channel_name": "财联社VIP文章分享",
+        "url": "https://t.me/clsvip/38139",
+        "published_at": "2026-12-08 10:32",
+        "timestamp": 1796697163,
+        "text": "【点金互动易】AI算力+机器视觉，国产算力服务器新建产线已正式签约，自研行业大模型融入端边云设备，这家公司旗下视觉机器人业务从物流场景延伸至半导体与新能源电池制造\n#大华股份\n#德尔玛",
+        "images": [],
+        "ai_tag": "行业纪要",
+        "ai_summary": "AI算力与机器视觉结合，大华股份业务持续延伸。"
+      },
+      {
+        "id": "clsvip/38138",
+        "channel_id": "clsvip",
+        "channel_name": "财联社VIP文章分享",
+        "url": "https://t.me/clsvip/38138",
+        "published_at": "2026-12-08 10:28",
+        "timestamp": 1796696884,
+        "text": "【研选•研报数据】集运淡季不淡，出海提速或为未来3年需求端重要变量，分析师看好集运相关A股上市公司；公司光互联业务持续放量，800G及1.6T产品规模化交付，海外客户拓展和产能扩张有望打开增长空间\n#锦江航运\n#华工科技\n#中谷物流",
+        "images": [],
+        "ai_tag": "风口研报",
+        "ai_summary": "集运出海提速，光互联业务规模化交付打开空间。"
+      },
+      {
+        "id": "clsvip/38136",
+        "channel_id": "clsvip",
+        "channel_name": "财联社VIP文章分享",
+        "url": "https://t.me/clsvip/38136",
+        "published_at": "2026-12-08 09:24",
+        "timestamp": 1796693091,
+        "text": "2026年12月8日投资避雷针：\n1）同业存款利率下调，期货公司保证金利息收入将进一步承压；\n2） DeepSeek V4.1Flash 1017周调用量环比下滑14%；\n3）国晟科技光伏业务板块主要子公司尚未恢复生产，公司股票12月9日起被实施其他风险警示，简称变更为\"ST国晟”；\n4） *ST正平实际控制人之一金生光被留置；海外市场重点关注包括：5）美股三大指数集体收跌，费城半导体指数跌近4%，Anthropic跌约8%；\n6）特斯拉与Spacex正式终止合并谈判，特斯拉大跌超10%。\n更多见下图：",
+        "images": [],
+        "ai_tag": "宏观策略",
+        "ai_summary": "投资避雷针：关注利率、AI调用量及个股风险。"
+      },
+      {
+        "id": "clsvip/38135",
+        "channel_id": "clsvip",
+        "channel_name": "财联社VIP文章分享",
+        "url": "https://t.me/clsvip/38135",
+        "published_at": "2026-12-08 09:24",
+        "timestamp": 1796693085,
+        "text": "20261208早间题材信息：\n1、华为数据通信产品涨价\n点评：据媒体报道，《华为数据通信产品目录价调整通知》显示，近期全球金银铜铝大宗原材料以及存储介质价格持续大幅上涨，叠加供应链、物流、能源等综合成本攀升，自2027年1月1日起，对部分数据通信产品及配套服务器等销售价格进行适当上调。\n2、政治局会议：内需和就业是明年重中之重\n点评：新华社消息，中共中央政治局12月7日召开会议，分析研究2027年经济工作。会议提出“把实施扩大内需战略和就业优先战略摆在突出位置”。会议还要求，实施更加积极有效财政政策，实施适度宽松货币政策，强化就业优先政策，加强各类政策协调配合。\n3、固态电池安全国标启动在即产业化拐点渐近\n点评：光大证券认为，固态电池生产可划分为前段（材料制备）、中段（电芯成型）和后段（性能激活）三大环节，与传统液态锂电池相比，全固态体系设备变化主要集中在前中道工序，将带来设备端新的增量需求。根据EVTank数据，2024年全球固态电池设备市场规模约40亿元，当前全固态产线主要处于实验室及中试阶段；预计到2030年市场规模将增长至约1079亿元，其中半固态与全固态设备分别约624亿元和455亿元。\n4、脑机接口技术正成为AI的“终极物理体现”\n点评：2026年被视为脑机接口“数据元年”，平安证劵研报显示，国内脑机接口相关产品市场规模2020年约20亿元，2025年51亿元，五年复合增速约20%；2026年至2035年复合增速预计抬升至35.8%，2035年有望达到949亿元。要实现未来多年35.8%的复合增速，数据正成为脑机接口技术研发、模型训练和临床转化关键底座。\n相关公司",
+        "images": [],
+        "ai_tag": "电报解读",
+        "ai_summary": "华为通信产品涨价，固态电池产业化拐点渐近。"
+      },
+      {
+        "id": "clsvip/38134",
+        "channel_id": "clsvip",
+        "channel_name": "财联社VIP文章分享",
+        "url": "https://t.me/clsvip/38134",
+        "published_at": "2026-12-08 09:24",
+        "timestamp": 1796693070,
+        "text": "基本面信息：\n12月7日召开的中共中央政治局会议指出，明年经济工作要坚持稳中求进、以进促稳，保持宏观政策基本稳定，强化宏观政策与改革举措协同配合。实施更加积极有效财政政策，实施适度宽松的货币政策，强化就业优先政策，加强各类政策协调配合。完善资本市场稳市机制，促进资本市场平稳健康发展。\n业内人士表示，从“加力稳就业、稳企业、稳市场、稳预期”到“完善资本市场稳市机制”，一系列部署为资本市场稳定运行注入确定性，也积蓄更持久的改革动能。",
+        "images": [],
+        "ai_tag": "宏观策略",
+        "ai_summary": "政治局会议部署经济工作，强化资本市场稳市机制。"
+      }
+    ]
+  }
+}
